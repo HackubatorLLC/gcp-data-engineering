@@ -1,0 +1,13 @@
+{
+  "name": "gcp-data-engineering-marketplace",
+  "owner": {
+    "name": "Ali Sabzevari"
+  },
+  "plugins": [
+    {
+      "name": "gcp-data-engineering",
+      "source": "./",
+      "description": "GCP data-engineering skills for Claude: BigQuery, Dataform/dbt, Dataflow, Spark, Composer, lakehouse, and more."
+    }
+  ]
+}
