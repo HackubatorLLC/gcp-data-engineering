@@ -1,6 +1,6 @@
 {
   "name": "gcp-data-engineering",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "GCP data-engineering skills for Claude: BigQuery development, Dataform/dbt pipelines, Dataflow/Spark on Dataproc, Cloud Composer orchestration, lakehouse catalogs, data cleaning, ML best practices, and notebook guidance. Ported from a Gemini/Antigravity standalone skill set.",
   "author": {
     "name": "Ali Sabzevari"
